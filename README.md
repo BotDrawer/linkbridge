@@ -12,7 +12,7 @@ A single Android application to install on both your **smartphone** and your **G
   
 ## How to use
 - Open the app on your Google TV.
-- Open a video in the YouTube app or your web browser.
+- Open a video from YouTube app or web browser on your smartphone.
 - Select the **Share** option and choose **LinkBridge** from the list.
 - The video link will automatically be sent to your Google TV.
 - You can now choose whether to open the link with **YouTube** or **NewPipe**.
