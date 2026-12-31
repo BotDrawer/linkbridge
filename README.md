@@ -9,12 +9,18 @@ A single Android application to install on both your **smartphone** and your **G
 - On Android: From Chrome or another application, use Share > LinkBridge.
 - The phone discovers the receiver via mDNS and sends it the URL.
 - Google TV launches the Android "Open with..." chooser, allowing the user to select an installed application that can handle the URL.
+  
+## How to use
+- Open the app on your Google TV.
+- Open a video in the YouTube app or your web browser.
+- Select the **Share** option and choose **LinkBridge** from the list.
+- The video link will automatically be sent to your Google TV.
+- You can now choose whether to open the link with **YouTube** or **NewPipe**.
 
 ## Limitations of this first version
 - The TV receiver must remain open in the foreground to be discoverable and receive links.
 - The phone and TV must be connected to the same local network, with no Wi-Fi client isolation enabled.
 - The Android chooser only displays applications that declare support for web links. Applications without a compatible intent filter will not appear.
-- This version has not yet been built or tested on a physical device. The build environment does not include the Android SDK or Gradle. Therefore, the ZIP file contains the Android Studio source project, not a precompiled APK.
 
 ## Languages
 
