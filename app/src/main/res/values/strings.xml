@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LinkBridge</string>
+    <string name="tv_title">LinkBridge — Google TV</string>
+    <string name="tv_subtitle">Keep this app open to receive links.</string>
+    <string name="receiver_starting">Starting receiver…</string>
+    <string name="phone_subtitle_title">LinkBridge</string>
+    <string name="phone_subtitle">Share a web address with this app to send it to your Google TV.</string>
+    <string name="waiting_for_link">Waiting for a link to share.</string>
+    <string name="receiver_ready">Receiver ready (port %1$d). Use the same Wi-Fi network as your phone.</string>
+    <string name="network_advertising_error">Network announcement error (%1$d).</string>
+    <string name="receiver_unavailable">Receiver unavailable (%1$s): %2$s</string>
+    <string name="open_link_with">Open link with…</string>
+    <string name="no_compatible_app">No compatible app installed.</string>
+    <string name="shared_content_no_link">The shared content does not contain an HTTP(S) link.</string>
+    <string name="searching_google_tv">Searching for Google TV…</string>
+    <string name="google_tv_not_found">No Google TV found. Open LinkBridge on your TV and check that both devices use the same Wi-Fi network.</string>
+    <string name="choose_tv">Choose a TV</string>
+    <string name="cancel">Cancel</string>
+    <string name="network_detection_failed">Network discovery failed: %1$s</string>
+    <string name="google_tv_search_failed">Unable to search for Google TV.</string>
+    <string name="sending_to_device">Sending to %1$s…</string>
+    <string name="address_not_found">Address not found</string>
+    <string name="link_sent">Link sent to %1$s.</string>
+    <string name="send_failed_code">Sending failed (%1$d).</string>
+    <string name="send_failed">Sending failed: %1$s</string>
+</resources>
